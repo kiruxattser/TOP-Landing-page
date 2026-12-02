@@ -10,6 +10,26 @@ body {
     background-color: #1F2937;
 }
 
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+ul {
+    display: flex;
+    flex-direction: row;
+    gap: 24px;
+}
+
+li {
+    list-style: none;
+}
+
+a {
+    text-decoration: none;
+}
+
 .logo {
     font-size: 24px;
     color: #F9FAF8;
@@ -26,9 +46,45 @@ body {
     font-size: 18px;
 }
 
+.hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.placeholder {
+    display: flex;
+    width: 600px;
+    height: 300px;
+    background-color: gray;
+    align-items: center;
+    justify-content: center;
+}
+
 button,
 .modal {
     background-color: #3882F6;
+    color: white;
+}
+
+.info {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.images {
+    width: 200px;
+    display: flex;
+    justify-content: center;
+    gap: 48px;
+}
+
+.frame {
+    width: 200px;
+    height: 200px;
+    border: 4px solid #3882F6;
+    border-radius: 16px;
 }
 
 .information {
@@ -38,12 +94,40 @@ button,
 }
 
 .quote {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
     background-color: #E5E7EB;
 }
 
+.field {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.modal {
+    display: flex;
+    max-width: fit-content;
+}
+
 p {
+    max-width: 60%;
     color: #1F2937;
     font-size: 36px;
     font-weight: 300;
     font-style: italic;
+}
+
+.credits {
+    display: flex;
+    justify-content: flex-end;
+}
+
+.footer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
 }
